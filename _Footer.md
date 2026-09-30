@@ -1,0 +1,1 @@
+Armor Cosmetic is a fork of [CosmeticArmorReworked](https://www.curseforge.com/minecraft/mc-mods/cosmetic-armor-reworked) by zlainsama and dmillerw, distributed under the Minecraft Mod Public License (MMPL) 1.0.1. Not affiliated with or endorsed by the original authors.
