@@ -10,7 +10,7 @@ One wiki covers every build. Each row is a published branch of [codex-skd/armor-
 
 | Minecraft | Loader | Armor Cosmetic | Java | Branch |
 |---|---|---|---|---|
-| 1.21.1 | NeoForge 21.1.249 | 1.0.2 | 21 | `minecraft/1.21.1/neoforge-21.1.249/main` |
+| 1.21.1 | NeoForge 21.1.259 | 1.0.3 | 21 | `minecraft/1.21.1/neoforge-21.1.259/main` |
 | 1.21.1 | Fabric Loader 0.19.5 + Fabric API 0.116.17+1.21.1 | 1.0.1 | 21 | `minecraft/1.21.1/fabric-0.19.5/main` |
 | 1.21.1 | MinecraftForge 52.1.16 | 0.0.0-beta.1 | 21 | `minecraft/1.21.1/forge-52.1.16/main` |
 | 26.1.2 | NeoForge 26.1.2.78 | 1.1.2 | 25 | `minecraft/26.1.2/neoforge-26.1.2.78/main` |
