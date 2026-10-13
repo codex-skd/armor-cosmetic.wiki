@@ -12,12 +12,16 @@ One wiki covers every build. Each row is a published branch of [codex-skd/armor-
 |---|---|---|---|---|
 | 1.21.1 | NeoForge 21.1.249 | 1.0.2 | 21 | `minecraft/1.21.1/neoforge-21.1.249/main` |
 | 1.21.1 | Fabric Loader 0.19.5 + Fabric API 0.116.17+1.21.1 | 1.0.1 | 21 | `minecraft/1.21.1/fabric-0.19.5/main` |
+| 1.21.1 | MinecraftForge 52.1.16 | 0.0.0-beta.1 | 21 | `minecraft/1.21.1/forge-52.1.16/main` |
 | 26.1.2 | NeoForge 26.1.2.78 | 1.1.2 | 25 | `minecraft/26.1.2/neoforge-26.1.2.78/main` |
 | 26.1.2 | Fabric Loader 0.19.5 + Fabric API 0.155.3+26.1.2 | 1.0.1 | 25 | `minecraft/26.1.2/fabric-0.19.5/main` |
+| 26.1.2 | MinecraftForge 64.1.4 | 0.0.0-beta.1 | 25 | `minecraft/26.1.2/forge-64.1.4/main` |
 | 26.2 | NeoForge 26.2.0.57 | 1.2.2 | 25 | `minecraft/26.2/neoforge-26.2.0.57/main` |
 | 26.2 | Fabric Loader 0.19.5 + Fabric API 0.161.0+26.2 | 1.0.1 | 25 | `minecraft/26.2/fabric-0.19.5/main` |
+| 26.2 | MinecraftForge 65.1.4 | 0.0.0-beta.1 | 25 | `minecraft/26.2/forge-65.1.4/main` |
 | 26.3 | NeoForge 26.3.0.26-beta | 1.0.1 | 25 | `minecraft/26.3/neoforge-26.3.0.26-beta/main` |
 | 26.3 | Fabric Loader 0.19.5 + Fabric API 0.161.0+26.3 | 1.0.1 | 25 | `minecraft/26.3/fabric-0.19.5/main` |
+| 26.3 | MinecraftForge 66.0.11 | 0.0.0-beta.1 | 25 | `minecraft/26.3/forge-66.0.11/main` |
 | 26.2 | NeoForge 26.2.0.45-beta *(legacy)* | 1.0.18 | 25 | `minecraft/26.2/neoforge-26.2.0.45-beta/main` |
 | 26.2 | NeoForge 26.2.0.37-beta *(legacy)* | 1.0.17 | 25 | `minecraft/26.2/neoforge-26.2.0.37-beta/main` |
 | 26.2 | NeoForge 26.2.0.32-beta *(legacy)* | 1.0.5 | 25 | `minecraft/26.2/neoforge-26.2.0.32-beta/main` |
@@ -31,16 +35,16 @@ One wiki covers every build. Each row is a published branch of [codex-skd/armor-
 
 ### What changes between builds
 
-- **Loader**: NeoForge builds use NeoForge configs (`config/armor_cosmetic/client.toml` and `common.toml`); Fabric builds use one JSON file (`config/armor_cosmetic.json`). The death-drop hook is a NeoForge event or a Fabric callback. See [API](API).
+- **Loader**: NeoForge and MinecraftForge builds use TOML configs (`config/armor_cosmetic/client.toml` and `common.toml`); Fabric builds use one JSON file (`config/armor_cosmetic.json`). The death-drop hook is a NeoForge event, a Forge event, or a Fabric callback. The Forge builds have no in-game config screen. These are **MinecraftForge** builds, not NeoForge: the two loaders are not interchangeable. See [API](API).
 - **Key binding**: unbound by default on 1.21.1, **Left Alt** on 26.x.
 - **Legacy NeoForge 26.2 betas** (26.2.0.32, 26.2.0.37 and 26.2.0.45): older interface and config layout, a different `/coshat`, and different death rules. Each page has a *Legacy 26.2 betas* note. The current NeoForge 26.2 build is 26.2.0.57.
-- **Languages**: 15 on most builds (English, Spanish, German, French, Italian, Dutch, Swedish, Polish, Japanese, Portuguese, Russian, Chinese, Korean, Turkish, Czech); the NeoForge 26.1.2 and 26.2.0.32-beta builds ship 11 (without Italian, Dutch, Swedish and Polish).
+- **Languages**: 15 on most builds (English, Spanish, German, French, Italian, Dutch, Swedish, Polish, Japanese, Portuguese, Russian, Chinese, Korean, Turkish, Czech); the NeoForge 26.1.2, Forge 26.1.2 and NeoForge 26.2.0.32-beta builds ship 11 (without Italian, Dutch, Swedish and Polish).
 
 ## Pages
 
 - [Getting started](Getting-Started): installation and requirements.
 - [Cosmetic inventory](Cosmetic-Inventory): the buttons, the slots and the toggles.
-- [Configuration](Configuration): every option, for NeoForge and Fabric.
+- [Configuration](Configuration): every option, for NeoForge, Forge and Fabric.
 - [Commands](Commands): `/clearcosarmor` and `/coshat`.
 - [Death and storage](Death-and-Storage): what happens to cosmetic items when you die, and where they are saved.
 - [API](API): using Armor Cosmetic from another mod.

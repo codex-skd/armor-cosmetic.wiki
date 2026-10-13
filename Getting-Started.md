@@ -6,7 +6,7 @@
 
 Armor Cosmetic must be installed on **both the server and every client**: the cosmetic inventory lives on the server and is synchronised to the players, and the client draws it.
 
-1. Install the loader that matches your build (NeoForge, or Fabric Loader plus Fabric API).
+1. Install the loader that matches your build (NeoForge, MinecraftForge, or Fabric Loader plus Fabric API).
 2. Put the Armor Cosmetic JAR for your Minecraft version and loader in the `mods` folder.
 3. Start the game. The config file is created on the first launch (see [Configuration](Configuration)).
 
@@ -18,8 +18,10 @@ JAR names follow `armor_cosmetic-<minecraft>-<loader>-<loader version>-<mod vers
 |---|---|
 | NeoForge 1.21.1 | Minecraft 1.21.x, NeoForge 21.1 or newer, Java 21 |
 | NeoForge 26.1.2 / 26.2 / 26.3 | That exact Minecraft version and at least the NeoForge version of the build (see [Home](Home#versions)), Java 25 |
+| Forge 1.21.1 | Minecraft 1.21.1, MinecraftForge 52.1.16 or newer, Java 21 |
 | Fabric 1.21.1 | Minecraft 1.21.1, Fabric Loader 0.19.5 or newer, Fabric API, Java 21 |
 | Fabric 26.1.2 / 26.2 / 26.3 | That Minecraft version, Fabric Loader 0.19.5 or newer, Fabric API, Java 25 |
+| Forge 26.1.2 / 26.2 / 26.3 | That exact Minecraft version and at least the MinecraftForge version of the build (see [Home](Home#versions)), Java 25 |
 
 There are no other required mods. Corail Tombstone is optional and changes the death behaviour (see [Death and storage](Death-and-Storage)).
 

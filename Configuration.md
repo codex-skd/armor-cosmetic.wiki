@@ -1,12 +1,13 @@
 # Configuration
 
-> Applies to all versions. NeoForge and Fabric store the same options in different files; the legacy NeoForge 26.2 betas use an older set of options (see the end of the page).
+> Applies to all versions. NeoForge, Forge and Fabric store the same options in different files; the legacy NeoForge 26.2 betas use an older set of options (see the end of the page).
 
 ## Where the options live
 
 | Build | File(s) | Notes |
 |---|---|---|
 | NeoForge (1.21.1, 26.1.2, 26.2.0.57, 26.3) | `config/armor_cosmetic/client.toml` and `config/armor_cosmetic/common.toml` | Standard NeoForge config files. On the 26.x builds they can also be edited in-game from the mod list (*Config* button); the 1.21.1 build has no config screen. |
+| Forge (1.21.1, 26.1.2, 26.2, 26.3) | `config/armor_cosmetic/client.toml` and `config/armor_cosmetic/common.toml` | Standard Forge config files. Forge builds have no in-game config screen: edit the files and restart. |
 | Fabric (all versions) | `config/armor_cosmetic.json` | One JSON file, read when the game or server starts: restart after editing it. Each option has a `_comment_<option>` entry that tells whether it is `[Client]` or `[Common]`. |
 
 **Client** options only change your own screen. **Common** options are read on both the server and the client; on a server, set them in the server's config.

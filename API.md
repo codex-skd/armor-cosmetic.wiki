@@ -48,7 +48,8 @@ Methods available on every build:
 | Build | `CAStacksBase` |
 |---|---|
 | NeoForge 1.21.1, 26.1.2, 26.2 (all 26.2 builds) | Extends NeoForge's `net.neoforged.neoforge.items.ItemStackHandler`, so the methods of that class are also available. |
-| NeoForge 26.3 and every Fabric build | Standalone class with only the methods listed above. |
+| Forge 1.21.1 and 26.1.2 | Extends Forge's `net.minecraftforge.items.ItemStackHandler`, so the methods of that class are also available. |
+| NeoForge 26.3, Forge 26.2 and 26.3, and every Fabric build | Standalone class with only the methods listed above. |
 
 Use only the methods in the first table if your code must work on every build.
 
@@ -77,6 +78,24 @@ NeoForge.EVENT_BUS.addListener((CosArmorDeathDrops event) -> {
     if (shouldKeep(player)) {
         event.setCanceled(true);
     }
+});
+```
+
+**Forge 1.21.1**: `com.skd.armorcosmetic.api.event.CosArmorDeathDrops` is a cancellable event on `MinecraftForge.EVENT_BUS`.
+
+```java
+MinecraftForge.EVENT_BUS.addListener((CosArmorDeathDrops event) -> {
+    if (shouldKeep(event.getEntityPlayer())) {
+        event.setCanceled(true);
+    }
+});
+```
+
+**Forge 26.1.2, 26.2 and 26.3** (EventBus 7): `CosArmorDeathDrops` is a record event with its own cancellable bus, `CosArmorDeathDrops.BUS`. A listener that returns `true` cancels the drop.
+
+```java
+CosArmorDeathDrops.BUS.addListener((CosArmorDeathDrops event) -> {
+    return shouldKeep(event.getEntityPlayer()); // true = cancel
 });
 ```
 
