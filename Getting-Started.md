@@ -10,7 +10,7 @@ Armor Cosmetic must be installed on **both the server and every client**: the co
 2. Put the Armor Cosmetic JAR for your Minecraft version and loader in the `mods` folder.
 3. Start the game. The config file is created on the first launch (see [Configuration](Configuration)).
 
-JAR names follow `armor_cosmetic-<minecraft>-<loader>-<loader version>-<mod version>.jar`, for example `armor_cosmetic-26.3-fabric-0.19.5-1.0.0.jar`.
+JAR names follow `armor_cosmetic-<minecraft>-<loader>-<loader version>-<mod version>.jar`, for example `armor_cosmetic-26.3-fabric-0.19.5-1.0.5.jar`.
 
 ## Requirements
 
