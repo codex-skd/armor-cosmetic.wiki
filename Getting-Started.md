@@ -20,6 +20,8 @@ JAR names follow `armor_cosmetic-<minecraft>-<loader>-<loader version>-<mod vers
 | NeoForge 26.1.2 / 26.2 / 26.3 | That exact Minecraft version and at least the NeoForge version of the build (see [Home](Home#versions)), Java 25 |
 | Forge 1.21.1 | Minecraft 1.21.1, MinecraftForge 52.1.16 or newer, Java 21 |
 | Fabric 1.21.1 | Minecraft 1.21.1, Fabric Loader 0.19.5 or newer, Fabric API, Java 21 |
+| Forge 1.20.1 | Minecraft 1.20.1, MinecraftForge 47.4.23 or newer, Java 17 |
+| Fabric 1.20.1 | Minecraft 1.20.1, Fabric Loader 0.19.5 or newer, Fabric API 0.92.6 or newer, Java 17 |
 | Fabric 26.1.2 / 26.2 / 26.3 | That Minecraft version, Fabric Loader 0.19.5 or newer, Fabric API, Java 25 |
 | Forge 26.1.2 / 26.2 / 26.3 | That exact Minecraft version and at least the MinecraftForge version of the build (see [Home](Home#versions)), Java 25 |
 

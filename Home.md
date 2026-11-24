@@ -13,6 +13,8 @@ One wiki covers every build. Each row is a published branch of [codex-skd/armor-
 | 1.21.1 | NeoForge 21.1.259 | 1.0.6 | 21 | `minecraft/1.21.1/neoforge-21.1.259/main` |
 | 1.21.1 | Fabric Loader 0.19.5 + Fabric API 0.116.17+1.21.1 | 1.0.4 | 21 | `minecraft/1.21.1/fabric-0.19.5/main` |
 | 1.21.1 | MinecraftForge 52.1.16 | 1.0.0 | 21 | `minecraft/1.21.1/forge-52.1.16/main` |
+| 1.20.1 | MinecraftForge 47.4.23 | 0.0.0-beta.1 | 17 | `minecraft/1.20.1/forge-47.4.23/main` |
+| 1.20.1 | Fabric Loader 0.19.5 + Fabric API 0.92.6+1.20.1 | 0.0.0-beta.1 | 17 | `minecraft/1.20.1/fabric-0.19.5/main` |
 | 26.1.2 | NeoForge 26.1.2.78 | 1.1.6 | 25 | `minecraft/26.1.2/neoforge-26.1.2.78/main` |
 | 26.1.2 | Fabric Loader 0.19.5 + Fabric API 0.155.3+26.1.2 | 1.0.5 | 25 | `minecraft/26.1.2/fabric-0.19.5/main` |
 | 26.1.2 | MinecraftForge 64.1.4 | 1.0.0 | 25 | `minecraft/26.1.2/forge-64.1.4/main` |
