@@ -40,7 +40,7 @@ One wiki covers every build. Each row is a published branch of [codex-skd/armor-
 - **Loader**: NeoForge and MinecraftForge builds use TOML configs (`config/armor_cosmetic/client.toml` and `common.toml`); Fabric builds use one JSON file (`config/armor_cosmetic.json`). The death-drop hook is a NeoForge event, a Forge event, or a Fabric callback. The Forge builds have no in-game config screen. These are **MinecraftForge** builds, not NeoForge: the two loaders are not interchangeable. See [API](API).
 - **Key binding**: unbound by default on 1.21.1, **Left Alt** on 26.x.
 - **Legacy NeoForge 26.2 betas** (26.2.0.32, 26.2.0.37 and 26.2.0.45): older interface and config layout, a different `/coshat`, and different death rules. Each page has a *Legacy 26.2 betas* note. The current NeoForge 26.2 build is 26.2.0.57.
-- **Languages**: all current builds ship the 15 languages: English, Spanish, German, French, Italian, Dutch, Swedish, Polish, Japanese, Portuguese, Russian, Chinese, Korean, Turkish and Czech.
+- **Languages**: all current builds ship 13 languages: English, Spanish (Spain and Mexico), German, French, Italian, Polish, Japanese, Portuguese (Brazil), Russian, Chinese (Simplified and Traditional) and Korean.
 
 ## Pages
 
