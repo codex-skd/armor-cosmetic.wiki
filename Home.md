@@ -10,20 +10,20 @@ One wiki covers every build. Each row is a published branch of [codex-skd/armor-
 
 | Minecraft | Loader | Armor Cosmetic | Java | Branch |
 |---|---|---|---|---|
-| 1.21.1 | NeoForge 21.1.259 | 1.0.6 | 21 | `minecraft/1.21.1/neoforge-21.1.259/main` |
-| 1.21.1 | Fabric Loader 0.19.5 + Fabric API 0.116.17+1.21.1 | 1.0.4 | 21 | `minecraft/1.21.1/fabric-0.19.5/main` |
-| 1.21.1 | MinecraftForge 52.1.16 | 1.0.0 | 21 | `minecraft/1.21.1/forge-52.1.16/main` |
-| 1.20.1 | MinecraftForge 47.4.23 | 0.0.0-beta.1 | 17 | `minecraft/1.20.1/forge-47.4.23/main` |
-| 1.20.1 | Fabric Loader 0.19.5 + Fabric API 0.92.6+1.20.1 | 0.0.0-beta.1 | 17 | `minecraft/1.20.1/fabric-0.19.5/main` |
-| 26.1.2 | NeoForge 26.1.2.78 | 1.1.6 | 25 | `minecraft/26.1.2/neoforge-26.1.2.78/main` |
-| 26.1.2 | Fabric Loader 0.19.5 + Fabric API 0.155.3+26.1.2 | 1.0.5 | 25 | `minecraft/26.1.2/fabric-0.19.5/main` |
-| 26.1.2 | MinecraftForge 64.1.4 | 1.0.0 | 25 | `minecraft/26.1.2/forge-64.1.4/main` |
-| 26.2 | NeoForge 26.2.0.57 | 1.2.6 | 25 | `minecraft/26.2/neoforge-26.2.0.57/main` |
-| 26.2 | Fabric Loader 0.19.5 + Fabric API 0.161.0+26.2 | 1.0.5 | 25 | `minecraft/26.2/fabric-0.19.5/main` |
-| 26.2 | MinecraftForge 65.1.4 | 1.0.0 | 25 | `minecraft/26.2/forge-65.1.4/main` |
-| 26.3 | NeoForge 26.3.0.99 | 1.0.6 | 25 | `minecraft/26.3/neoforge-26.3.0.99/main` |
-| 26.3 | Fabric Loader 0.19.5 + Fabric API 0.161.0+26.3 | 1.0.5 | 25 | `minecraft/26.3/fabric-0.19.5/main` |
-| 26.3 | MinecraftForge 66.0.11 | 1.0.0 | 25 | `minecraft/26.3/forge-66.0.11/main` |
+| 1.21.1 | NeoForge 21.1.259 | 1.0.7 | 21 | `minecraft/1.21.1/neoforge-21.1.259/main` |
+| 1.21.1 | Fabric Loader 0.19.5 + Fabric API 0.116.17+1.21.1 | 1.0.5 | 21 | `minecraft/1.21.1/fabric-0.19.5/main` |
+| 1.21.1 | MinecraftForge 52.1.16 | 1.0.1 | 21 | `minecraft/1.21.1/forge-52.1.16/main` |
+| 1.20.1 | MinecraftForge 47.4.23 | 0.0.0-beta.2 | 17 | `minecraft/1.20.1/forge-47.4.23/main` |
+| 1.20.1 | Fabric Loader 0.19.5 + Fabric API 0.92.6+1.20.1 | 0.0.0-beta.2 | 17 | `minecraft/1.20.1/fabric-0.19.5/main` |
+| 26.1.2 | NeoForge 26.1.2.78 | 1.1.9 | 25 | `minecraft/26.1.2/neoforge-26.1.2.78/main` |
+| 26.1.2 | Fabric Loader 0.19.5 + Fabric API 0.155.3+26.1.2 | 1.0.7 | 25 | `minecraft/26.1.2/fabric-0.19.5/main` |
+| 26.1.2 | MinecraftForge 64.1.4 | 1.0.2 | 25 | `minecraft/26.1.2/forge-64.1.4/main` |
+| 26.2 | NeoForge 26.2.0.95 | 1.2.8 | 25 | `minecraft/26.2/neoforge-26.2.0.95/main` |
+| 26.2 | Fabric Loader 0.19.5 + Fabric API 0.161.0+26.2 | 1.0.7 | 25 | `minecraft/26.2/fabric-0.19.5/main` |
+| 26.2 | MinecraftForge 65.1.4 | 1.0.2 | 25 | `minecraft/26.2/forge-65.1.4/main` |
+| 26.3 | NeoForge 26.3.0.99 | 1.0.8 | 25 | `minecraft/26.3/neoforge-26.3.0.99/main` |
+| 26.3 | Fabric Loader 0.19.5 + Fabric API 0.161.0+26.3 | 1.0.7 | 25 | `minecraft/26.3/fabric-0.19.5/main` |
+| 26.3 | MinecraftForge 66.0.11 | 1.0.2 | 25 | `minecraft/26.3/forge-66.0.11/main` |
 | 26.2 | NeoForge 26.2.0.45-beta *(legacy)* | 1.0.18 | 25 | `minecraft/26.2/neoforge-26.2.0.45-beta/main` |
 | 26.2 | NeoForge 26.2.0.37-beta *(legacy)* | 1.0.17 | 25 | `minecraft/26.2/neoforge-26.2.0.37-beta/main` |
 | 26.2 | NeoForge 26.2.0.32-beta *(legacy)* | 1.0.5 | 25 | `minecraft/26.2/neoforge-26.2.0.32-beta/main` |
