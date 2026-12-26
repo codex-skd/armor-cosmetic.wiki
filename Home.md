@@ -15,7 +15,7 @@ One wiki covers every build. Each row is a published branch of [codex-skd/armor-
 | 1.21.1 | MinecraftForge 52.1.16 | 1.0.1 | 21 | `minecraft/1.21.1/forge-52.1.16/main` |
 | 1.20.1 | MinecraftForge 47.4.23 | 0.0.0-beta.2 | 17 | `minecraft/1.20.1/forge-47.4.23/main` |
 | 1.20.1 | Fabric Loader 0.19.5 + Fabric API 0.92.6+1.20.1 | 0.0.0-beta.2 | 17 | `minecraft/1.20.1/fabric-0.19.5/main` |
-| 26.1.2 | NeoForge 26.1.2.78 | 1.1.9 | 25 | `minecraft/26.1.2/neoforge-26.1.2.78/main` |
+| 26.1.2 | NeoForge 26.1.2.78 | 1.1.13 | 25 | `minecraft/26.1.2/neoforge-26.1.2.78/main` |
 | 26.1.2 | Fabric Loader 0.19.5 + Fabric API 0.155.3+26.1.2 | 1.0.7 | 25 | `minecraft/26.1.2/fabric-0.19.5/main` |
 | 26.1.2 | MinecraftForge 64.1.4 | 1.0.2 | 25 | `minecraft/26.1.2/forge-64.1.4/main` |
 | 26.2 | NeoForge 26.2.0.95 | 1.2.8 | 25 | `minecraft/26.2/neoforge-26.2.0.95/main` |
@@ -38,7 +38,7 @@ One wiki covers every build. Each row is a published branch of [codex-skd/armor-
 ### What changes between builds
 
 - **Loader**: NeoForge and MinecraftForge builds use TOML configs (`config/armor_cosmetic/client.toml` and `common.toml`); Fabric builds use one JSON file (`config/armor_cosmetic.json`). The death-drop hook is a NeoForge event, a Forge event, or a Fabric callback. The Forge builds have no in-game config screen. These are **MinecraftForge** builds, not NeoForge: the two loaders are not interchangeable. See [API](API).
-- **Key binding**: unbound by default on 1.21.1, **Left Alt** on 26.x.
+- **Key binding**: unbound by default on 1.21.1 and on NeoForge 26.1.2 (1.1.13 and later), **Left Alt** on the other 26.x builds.
 - **Legacy NeoForge 26.2 betas** (26.2.0.32, 26.2.0.37 and 26.2.0.45): older interface and config layout, a different `/coshat`, and different death rules. Each page has a *Legacy 26.2 betas* note. The current NeoForge 26.2 build is 26.2.0.57.
 - **Languages**: all current builds ship 13 languages: English, Spanish (Spain and Mexico), German, French, Italian, Polish, Japanese, Portuguese (Brazil), Russian, Chinese (Simplified and Traditional) and Korean.
 

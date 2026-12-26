@@ -56,7 +56,8 @@ The *Open Cosmetic Armor Inventory* key (in *Controls → Inventory*) opens the 
 | Build | Default key |
 |---|---|
 | 1.21.1 (NeoForge, Forge and Fabric) | Not bound |
-| 26.1.2, 26.2, 26.3 and the legacy 26.2 betas | Left Alt |
+| 26.1.2 NeoForge, 1.1.13 and later | Unbound |
+| Other 26.x builds | Left Alt |
 
 ## Legacy 26.2 betas
 
