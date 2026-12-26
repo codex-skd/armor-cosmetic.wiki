@@ -57,6 +57,7 @@ The *Open Cosmetic Armor Inventory* key (in *Controls → Inventory*) opens the 
 |---|---|
 | 1.21.1 (NeoForge, Forge and Fabric) | Not bound |
 | 26.1.2 NeoForge, 1.1.13 and later | Unbound |
+| 26.2 NeoForge, 1.2.11 and later | Unbound |
 | Other 26.x builds | Left Alt |
 
 ## Legacy 26.2 betas
